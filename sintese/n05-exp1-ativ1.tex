@@ -1,0 +1,98 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Nomeie o arquivo e o título com o experimento
+% e a atividade correspondente!
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Configurações
+\documentclass[onecolumn, A4]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[TU]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{microtype}
+
+\begin{document}
+
+
+\title{
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	Síntese do Experimento 1 Atividade 1 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	\\ \large Curso de Física Experimental 3, Instituto de Física da Universidade de São Paulo
+}
+
+\author{
+	Grupo N05 \\
+	Beatriz Gouveia D'Aurea NUSP 5838070, \\
+	Lorenzo Ferreira Cicoti NUSP 17024697, \\
+	Samira Lisboa Santos NUSP 13911550
+}
+\date{\today}
+\maketitle
+\newpage
+
+\section{Introdução}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+O presente experimento teve como objetivo determinar
+a resistência interna de um voltímetro. Para tanto, montou-se
+um circuito elétrico em que se conhecia a tensão da fonte e o valor 
+de uma resistência externa, fazendo-se leituras da tensão no voltímetro.
+Os dados foram estudados à luz da Lei de Ohm e das Leis de Kirchoff.
+
+A Lei de Ohm estabelece uma relação entre resistência $R$, a voltagem $U$
+e a corrente elétrica $i$ de um resistor ôhmico. É possível escrever a tensão como 
+função da corrente, conforme Equação \eqref{eq:ohm}, em que tal resistência constante 
+corresponde ao coeficiente angular da reta. 
+\begin{equation}
+	\label{eq:ohm}
+	U = R \cdot i
+\end{equation} 
+
+As Leis de Kirchoff indicam o que ocorre com a tensão $U$ e a corrente $i$ para cada 
+associação de resistores. De acordo com elas, quando dois resistores são conectados 
+em série, ambos compartilham da mesma corrente elétrica, cujo valor é igual à corrente
+do sistema. Porém, na mesma situação, a tensão total do sistema é dividida entre os 
+resistores, idealmente sem perdas, de modo que a voltagem sobre cada um dos resistores 
+seja proporcional às suas resistências (Conforme Lei de Ohm)). Por outro lado, quando a associação é em
+paralelo, o contrário acontece: ambos estão sujeitos à tensão do sistema e a corrente
+se divide proporcionalmente.
+\begin{equation}
+	\label{eq:kirchoff-série}
+	i_{total} = i_1 = i_2 = ... = i_n
+	U_{total} = U_1 + U_2 + ... + U_n
+\end{equation}  
+\begin{equation}
+	\label{eq:kirchoff-paralelo}
+	i_{total} = i_1 + i_2 + ... + i_n
+	U_{total} = U_1 = U_2 = ... = U_n
+\end{equation}  
+
+Assim, ao estudar as associações do circuito elétrico, pode-se, a partir dos
+valores de tensão conhecidos, determinar como a tensão e a corrente são dispostas ao 
+longo do circuito (nos resistores do voltímetro, do circuito e do sistema como um todo) 
+e calcular a resistência do equipamento.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Dados e resultados}
+\subsection{Materiais e Métodos}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Descrição experimental detalhada, com desafios
+encontrados e foto da montagem
+(dica do monitor). 1 página
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Resultados e análise}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Inserir tabelas e gráficos como figuras,
+referenciar e analisar. 2 páginas
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Discussão e conclusões}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Falar da importância, revisitar resultados finais,
+discutir técnicas de laboratório. 1 página
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{document}
