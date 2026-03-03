@@ -33,6 +33,8 @@
 \maketitle
 \newpage
 
+\input{../textos-padrao/intro.tex}
+
 \section{Introdução}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 O presente experimento teve como objetivo determinar
@@ -41,34 +43,9 @@ um circuito elétrico em que se conhecia a tensão da fonte e o valor
 de uma resistência externa, fazendo-se leituras da tensão no voltímetro.
 Os dados foram estudados à luz da Lei de Ohm e das Leis de Kirchoff.
 
-A Lei de Ohm estabelece uma relação entre resistência $R$, a voltagem $U$
-e a corrente elétrica $i$ de um resistor ôhmico. É possível escrever a tensão como 
-função da corrente, conforme Equação \eqref{eq:ohm}, em que tal resistência constante 
-corresponde ao coeficiente angular da reta. 
-\begin{equation}
-	\label{eq:ohm}
-	U = R \cdot i
-\end{equation} 
+\ohm 
 
-As Leis de Kirchoff indicam o que ocorre com a tensão $U$ e a corrente $i$ para cada 
-associação de resistores. De acordo com elas, quando dois resistores são conectados 
-em série, ambos compartilham da mesma corrente elétrica, cujo valor é igual à corrente
-do sistema. Porém, na mesma situação, a tensão total do sistema é dividida entre os 
-resistores, idealmente sem perdas, de modo que a voltagem sobre cada um dos resistores 
-seja proporcional às suas resistências (Conforme Lei de Ohm)). Por outro lado, quando a associação é em
-paralelo, o contrário acontece: ambos estão sujeitos à tensão do sistema e a corrente
-se divide proporcionalmente.
-\begin{equation}
-	\label{eq:kirchoff-série}
-	i_{total} = i_1 = i_2 = ... = i_n
-	U_{total} = U_1 + U_2 + ... + U_n
-\end{equation}  
-\begin{equation}
-	\label{eq:kirchoff-paralelo}
-	i_{total} = i_1 + i_2 + ... + i_n
-	U_{total} = U_1 = U_2 = ... = U_n
-\end{equation}  
-
+\kirchoff
 Assim, ao estudar as associações do circuito elétrico, pode-se, a partir dos
 valores de tensão conhecidos, determinar como a tensão e a corrente são dispostas ao 
 longo do circuito (nos resistores do voltímetro, do circuito e do sistema como um todo) 
