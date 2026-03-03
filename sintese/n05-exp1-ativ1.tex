@@ -46,6 +46,7 @@ Os dados foram estudados à luz da Lei de Ohm e das Leis de Kirchoff.
 \ohm 
 
 \kirchoff
+
 Assim, ao estudar as associações do circuito elétrico, pode-se, a partir dos
 valores de tensão conhecidos, determinar como a tensão e a corrente são dispostas ao 
 longo do circuito (nos resistores do voltímetro, do circuito e do sistema como um todo) 
@@ -55,21 +56,112 @@ e calcular a resistência do equipamento.
 \section{Dados e resultados}
 \subsection{Materiais e Métodos}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-Descrição experimental detalhada, com desafios
-encontrados e foto da montagem
-(dica do monitor). 1 página
+Para a realização do experimento, foi construído um circuito elétrico, conforme a Figura
+\ref{fig:montagem}, cuja montagem pode ser esquematizada pela Figura \ref{fig:esquema}. 
+Esse circuito era alimentado por uma fonte de eletricidade com corrente contínua e 
+tensão variável (Instrutherm FA-3003). No polo positivo da fonte, foi posto um fio que 
+a conectava, em série, ao multímetro 1 (Minipa ET-2042D), programado para medir a tensão
+de uma corrente contínua em escala de 20V. Esse multímetro é o voltímetro cuja 
+resistência deve ser determinada no experimento. No circuito, além de estar conectado 
+em série à fonte, ele estava ligado (também em série) a um resistor cujo valor nominal é
+de 2,7 $M \Omega$ . Esse resistor conectava-se ao polo negativo da fonte. Além disso,
+em paralelo com a fonte, foi associado o multímetro 2 (Minipa ET-1953); assim como o
+multímetro 1, estava programado para medir a tensão de uma corrente contínua. Isso
+foi feito com o objetivo de averiguar se a tensão que a fonte induzia no sistema 
+realmente possuía o valor apontado.
+
+\begin{figure}
+\includegraphics[width=0.8\columnwidth]{../figuras/montagem.png}
+\caption{
+	Montagem do experimento. Fonte: autoral
+}
+\label{fig:montagem}
+\end{figure}
+
+\begin{figure}
+\includegraphics[width=0.8\columnwidth]{../figuras/esquema.png}
+\caption{
+	Representação esquematizada do circuito. Fonte: autoral, produzida com auxílio
+	do software CircuitLab.
+}
+\label{fig:esquema}
+\end{figure}
+
+Após a montagem do circuito, foram realizadas 20 medições de voltagem. Em cada uma,
+a fonte fornecia uma tensão aleatória entre 0 e 20V. Ademais, mediu-se a resistência do
+resistor, com o auxílio do multímetro 2, para se obter um valor que fosse mais preciso
+comparado ao nominal e incluir as devidas incertezas. A partir desses dados, foi 
+realizada análise do experimento e o cálculo da resistência do multímetro 1. Vale 
+destacar que, para referência durante o experimento, a resistência do 
+multímetro 1 foi medida com o uso do multímetro 2.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \subsection{Resultados e análise}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-Inserir tabelas e gráficos como figuras,
-referenciar e analisar. 2 páginas
+Após coleta dos dados, foi possível esboçar dois gráficos, discutidos a seguir.
+
+\begin{figure}
+\includegraphics[width=0.8\columnwidth]{../figuras/curva-angular.png}
+\caption{
+	Ajuste: $f(x) = a \cdot x$ . Fonte: autoral, produzido com auxílio do software Atus.
+}
+\label{fig:angular}
+\end{figure}
+
+Em primeira análise, obteve-se um ajuste condizente com o que se espera de um resistor
+ôhmico. Nota-se que todos os pontos seguem a reta delineada sem tendências apreciáveis.
+Assim, o valor estimado para coeficiente angular (correspondente à resistência
+interna do multímetro, conforme Equação \ref{eq:ohm}) foi de 
+$a = R = (9,65 \pm 0,02) M \Omega$. 
+Além disso, para tal esboço, chegou-se a $\chi ^ 2 = 7$, um valor adequado para
+o número de graus de liberdade neste contexto.
+
+\begin{figure}
+\includegraphics[width=0.8\columnwidth]{../figuras/curva-linear.png}
+\caption{
+	Ajuste: $f(x) = a \cdot x + b$ . Fonte: autoral, produzido com auxílio do software Atus.
+}
+\label{fig:linear}
+\end{figure}
+
+Em seguida, aplicando uma segunda análise aos mesmos dados, alcançou-se o esboço do
+Gráfico \ref{fig:linear}. A princípio, ambas as retas são bem parecidas. Porém, ao 
+contemplar os valores dos parâmetros ajustados nesta, sendo eles
+$a = R = (9,73 \pm 0,05) M \Omega$ e
+$b = (-0,07 \pm 0,03)V$, sendo b um parâmetro de qualidade de reta, vemos que há sutis
+mudanças entre os dois ajustes. Mas a principal questão surge com $\chi ^ 2 = 3$, um
+valor abaixo do esperado, evidenciando que as incertezas aplicadas, que foram retiradas 
+dos manuais de instruções dos próprios multímetros, foram superestimadas nesse contexto.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \section{Discussão e conclusões}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-Falar da importância, revisitar resultados finais,
-discutir técnicas de laboratório. 1 página
+Tendo em vista os dados coletados e a análise feita anteriormente, pode-se comparar os 
+valores obtidos, a fim de aprofundar o entendimento dos resultados obtidos. Ao realizar
+o teste-Z entre os dois valores de resistência interna, vemos que $Z = 1,48$. Portanto,
+ambos são compatíveis entre si e válidos para representar a resistência interna do 
+multímetro, dependendo da análise pretendida.
+
+Contudo, há o parâmetro de qualidade b que, conforme Lei de Ohm (Equação \ref{eq:ohm}),
+deveria ser igual a zero. Apesar disso, realizando o teste-Z entre o valor de 
+$b = (-0,07 \pm 0,03)V$ e 0, tem-se $Z = 2,33$. Logo, facilmente se vê que os valores são
+compatíveis, mostrando que b não impacta significativamente os resultados da análise 
+nem contradiz com o modelo teórico aplicado, Portanto, pode-se priorizar o valor do 
+primeiro ajuste, uma vez que o parâmetro experimental b pode ser omitido na análise 
+final.
+
+Em relação ao $\chi ^2$ do Gráfico \ref{fig:linear}, o baixo valor revela 
+superestimação da incerteza na análise. Apesar da troca de termos no manual, as instruções
+utilizadas indicam a acurácia do aparelho, não a precisão. Assim, para o parâmetro b 
+diferente de 0 (que acarreta em falta de veracidade e foi omitido na análise), o 
+$\chi ^ 2$ baixo indica que a precisão do aparelho é maior do que sua acurácia. Isso é
+confirmado pelo ótimo valor de $\chi ^ 2 = 7$ no ajuste do Gráfico \ref{fig:angular}.
+
+Desse modo, foi possível determinar um valor através da coleta de dados e comparação 
+resultados, sendo a almejada resistência interna do multímetro:
+\begin{equation*}
+R_{int} = 9,65(2) M \Omega
+\end{equation*} 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \end{document}
