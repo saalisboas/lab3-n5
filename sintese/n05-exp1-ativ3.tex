@@ -1,0 +1,167 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Nomeie o arquivo e o título com o experimento
+% e a atividade correspondente!
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Configurações
+\documentclass[onecolumn, A4]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[TU]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{microtype}
+
+\begin{document}
+
+
+\title{
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	Síntese do Experimento 1 Atividade 3 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+	\\ \large Curso de Física Experimental 3, Instituto de Física da Universidade de São Paulo
+}
+
+\author{
+	Grupo N05 \\
+	Beatriz Gouveia D'Aurea NUSP 5838070, \\
+	Lorenzo Ferreira Cicoti NUSP 17024697, \\
+	Samira Lisboa Santos NUSP 13911550
+}
+\date{\today}
+\maketitle
+\newpage
+
+\section{Introdução}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+O osciloscópio é um instrumento de suma importância para o curso de física 3, uma vez que ele nos permite visualizar graficamente a tensão de um sinal elétrico em relação ao tempo, além de determinar frequência, forma de onda, amplitude, entre outras grandezas.
+Assim, define-se como objetivo deste experimento o manuseio do osciloscópio para estudar e comparar as propriedades dos sinais elétricos provindos de uma tomada de 127V e outra de 220V. Para isso, precisamos primeiro entender como esse sinal chega na tomada. A corrente alternada (AC) é o sistema vigente para as tomadas residenciais contempladas por este presente estudo, o que significa que os elétrons mudam de direção periodicamente, promovendo a oscilação do sinal entre positivo e negativo.
+Então, o gráfico da tensão elétrica pelo tempo será uma senóide determinada pela seguinte equação de onda:
+
+\begin{equation}
+     \label{eq:tensao}
+     V(t) = V \cdot sen(\omega t + \phi)
+\end{equation}
+
+onde $V$ é a amplitude (tensão) do sinal elétrico, $\omega$ a frequência da onda e $\phi$ a sua fase. Nesse caso, o esperado para a rede residencial é:
+
+\begin{equation}
+    \label{eq:tensao-127}
+    V(t)_{127V} = 127 \cdot sen(60t)
+\end{equation}
+
+e, também, para a outra tomada:
+\begin{equation}
+    \label{eq:tensao-220}
+V(t)_{220V} = \Delta V(t)_{127V} = 127 \cdot \sin(60 t + \phi_{1}) - 127 \cdot \sin(60t  + \phi_{2}) 
+\end{equation}
+
+Porém, boa parte das medidas tratam-se da tensão nos picos do senoide, chamada de "Pico a pico" $V_{pp}$. Para convertê-la para um valor eficaz, de valor residencial nominalmente conhecido (127V ou 220V), utiliza-se da expressão \ref{eq:eficaz}
+\begin{equation}
+    \label{eq:eficaz}
+     V_e = V_p \sqrt{2} = 1/2 V_{pp} \sqrt{2}
+\end{equation}
+
+Portanto, ao realizar as medidas dos sinais elétricos, deve-se ter tais expressões para V(t) como referência teórica para a posterior comparação com os valores obtidos através da leitura do osciloscópio.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Dados e resultados}
+\subsection{Materiais e Métodos}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+No experimento, foram medidas as ondas de tensão elétrica de duas tomadas, uma delas com 220 V e, a outra, com 127 V. Para isso, foi conectado um cabo de força na tomada cuja onda seria medida, de modo a conectá-la a uma caixa divisora de tensão. Dentro da caixa, a tensão de cada fase da tomada era encaminhada, separadamente, a uma sequência de resistores, como evidente na figura \ref{fig:montagem}. Isso foi feito com o objetivo de dividir a tensão da tomada por dez, para que ela não cause nenhum problema aos instrumentos de medição. Por fim, a caixa teve os seus terminais de fase conectados a um osciloscópio Tektroniz TDS2002C, que forneceu os valores relativos às ondas de tensão de cada tomada.
+
+\begin{figure}
+\includegraphics[width=0.8\columnwidth]{../grafico/esquema-e1a3.png}
+\caption{
+Esquema de funcionamento da caixa divisora de tensão. Fonte: CARLIN FILHO, Nelson. Física experimental III aula 3. 24 mar. 2026. Apresentação de slides.
+}
+\label{fig:montagem}
+\end{figure}
+
+Vale destacar que, para a obtenção dos dados de amplitude da onda de tensão, foi utilizado o valor do pico a pico indicado pelo próprio osciloscópio. Além disso, na medição da onda da tomada de 220 V, foi utilizada, no osciloscópio, a função de subtração das ondas das duas fases, para assim, encontrar a diferença de potencial total entre as duas fases.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsection{Resultados e análise}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{127V}
+Conforme Equação \ref{eq:tensao-127}, o valor eficaz esperado pela redução na escala de 10 pela caixa (Figura \ref{fig:montagem}), assim como o registrado com voltímetro e osciloscópio – e suas devidas incertezas – são mostrados na Tabela \ref{tab:127}. O cálculo de Eficaz é feito a partir da Equação \ref{eq:eficaz}.
+
+\begin{table}
+\label{tab:127}
+\caption{Valores e incertezas teóricos, do voltímetro e do osciloscópio para tensão}
+\begin{tabular}{|l|c|c|}
+Medida & Valor (V) & Incerteza (V) \\
+Teórica & 12,7 & - \\
+Voltímetro & 11,35 & 0,26 \\
+Pico a Pico & 32,0 & 0,2 \\
+Eficaz & 11,31 & 0,07 \\
+\end{tabular}
+\end{table}
+
+Pode-se observar, portanto, que apesar das medidas eficazes do voltímetro e do osciloscópio serem compatíveis dentro de suas incertezas, são menores do que a voltagem esperada para uma tomada de 127V.
+
+\subsubsection{220V}
+No caso de 220V, espera-se um comportamento diferente: dois senoides que, subtraídos, geram a expressão geral. Na configuração do osciloscópio, essa subtração é chamada de curva "Matemática".
+
+\begin{figure}
+\includegraphics[width=0.8\columnwidth]{../grafico/osciloscopio-e1a3.png}
+\caption{
+	Fotografia da tela do osciloscópio para medidas em 220V. A curva vermelha é a subtração das outras duas.
+    Fonte: autoral
+}
+\label{fig:montagem}
+\end{figure}
+
+As medidas pelo osciloscópio podem ser vista grafica e numericamente na Figura \ref{fig:osciloscopio}. Os valores de tensão esperados teoricamente (valor nominal, caixa redutora de tensão e Equação \ref{eq:eficaz}) e recebidos estão dispostos nas Tabelas \ref{tab:220-tensao} e \ref{tab:220-mat}.
+
+\begin{table}
+\label{tab:220-tensão}
+\caption{Valores e incertezas teóricos e do osciloscópio para tensão dos senoides}
+\begin{tabular}{|l|c|c|}
+Tensão & Valor (V) & Incerteza (V) \\
+Eficaz Teórico & 12,7 & - \\
+Pico a pico 1 & 33,4 & 0,1 \\
+Eficaz 1 & 11,81 & 0,03 \\
+Pico a pico 2 & 32,6 & 0,2 \\
+Eficaz 2 & 11,52 & 0,07 \\
+\end{tabular}
+\end{table}
+
+É perceptível que o valor de tensão recebido é incompatível e significativamente menor do que o nominal.
+
+Quanto à frequência, o valor esperado para rede residencial é de $60Hz$. Medindo no osciloscópio, se mostrou compatível dentro da incerteza, tendo o primeiro senoide frequência de $ (60,0 \pm 0,2) Hz $ e o segundo de $ (60,1 \pm 0,1) Hz $.
+
+O valor de defasagem delimita qual a separação das duas ondas recebidas, conforme Equação \ref{eq:tensao-220}. O valor medido foi de $ (120 \pm 1) ^ \circ $. Manipulando-se algebricamente, pode-se inserir referencial de forma a corresponder $\phi_{1} = 0$ e $\phi_{2} = {2 \pi} / 3 $.
+
+Conforme Equação \ref{eq:tensao-220}, utilizando os valores de fase descritos e a identidade $\sin A - \sin B = 2 \cos ({A + B} / 2) \sin ({A - B} / 2)$, obtemos: \\
+$ V(t)_{220V}= 25,4 \cos (\omega t + pi / 3) \sin(pi / 3) $ \\ 
+$ V(t)_{220V} = 12,7 \sqrt{3} \cos(60t+ \pi / 3) $ \\
+
+\begin{table}
+\label{tab:220-mat}
+\caption{Valores e incertezas teóricos e do osciloscópio para a onda Matemática}
+\begin{tabular}{|l|c|c|}
+Matemática & Valor & Incerteza \\
+Tensão eficaz teórica & 22 V & - \\
+Pico a pico & 50,8 V & 0,1 V \\
+Eficaz & 17,96 V & 0,03 V \\
+Fase calculada (transformação para seno) & ${{5 pi} / 6} ^ \circ $ & - \\
+Fase & ${{5 pi} / 6} ^ \circ $ & $\pi / 180 ^ \circ$ \\
+\end{tabular}
+\end{table}
+
+Tendo, assim, compatibilidade com o modelo e tensão recebida menor que a nominal.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Discussão e conclusões}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Através das leituras efetuadas pelo osciloscópio, foi possível esboçar ondas que se aproximam apreciavelmente da forma obtida pela teoria. Assim, conclui-se que o método aplicado, em união com o bom uso do aparato experimental, nos forneceu valores condizentes com o esperado e, assim, foi possível comparar graficamente os dados experimentais esboçados pelo visor do osciloscópio com as ondas esboçadas matematicamente. Quanto aos valores nominais de tensão, percebeu-se que são maiores do que os medidos, por ser uma aproximação da rede e por possíveis perdas durante o experimento.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{document}
